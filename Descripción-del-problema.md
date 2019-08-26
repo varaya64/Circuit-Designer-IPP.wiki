@@ -2,4 +2,4 @@ Circuit Designer es un programa que permite al usuario la creación de circuitos
 
 
 ***
-Disenador de circuitos:
+## Diseñador de circuitos:
