@@ -1,0 +1,1 @@
+Circuit Designer es un programa que permite al usuario la creación de circuitos por media de compuertas lógicas.  
