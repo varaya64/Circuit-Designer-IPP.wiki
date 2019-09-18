@@ -1,10 +1,9 @@
 =head1  Historias de Usuario
 
-C<>
 1- Yo como usuario quiero poder diseñar circuitos con el fin de poder simularlos.
-C<>
+
 2- Quiero poder utilizar las compuertas básicas AND, OR, XOR, NOT, XNOR, NOR Y NAND, para diseñar mis propios circuitos.
-C<>
+
 3- Yo como usuario quiero poder visualizar las compuertas básicas en un menú con el fin de saber que tengo a disposición de usar.
 
 4- Yo como usuario quiero poder arrastrar y pegar las compuertas lógicas a un ambiente de trabajo con el fin de un utilizarlas para diseñar un circuito.
