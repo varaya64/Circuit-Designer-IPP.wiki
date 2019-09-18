@@ -1,4 +1,4 @@
-
+I<HISTORIAS DE USURAIO>
 1- Yo como usuario quiero poder diseñar circuitos con el fin de poder simularlos.
 
 2- Quiero poder utilizar las compuertas básicas AND, OR, XOR, NOT, XNOR, NOR Y NAND, para diseñar mis propios circuitos.
