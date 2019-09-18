@@ -1,0 +1,1 @@
+[Diagrama](https://www.lucidchart.com/publicSegments/view/5cbf6b4a-7c7b-419f-ad85-6965dcf77f62/image.png)
