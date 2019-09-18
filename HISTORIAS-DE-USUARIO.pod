@@ -1,4 +1,3 @@
-=head1  Historias de Usuario
 
 1- Yo como usuario quiero poder diseñar circuitos con el fin de poder simularlos.
 
